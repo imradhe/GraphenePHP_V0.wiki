@@ -26,6 +26,7 @@ APP_URL = http://localhost/
 APP_SLUG = [Directory name]
 
 > i.e. if directory path is C:\xampp\htdocs\MyCoolApp <br>
+Then <br>
 > APP_SLUG = MyCoolApp
 
 ## Database Connection
