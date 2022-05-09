@@ -28,6 +28,7 @@ APP_SLUG = [Directory name]
 > i.e. if directory path is C:\xampp\htdocs\MyCoolApp <br>
 > APP_SLUG = MyCoolApp
 
+## Database Connection
 Now create a database in phpmyadmin and add your database details in config file
 ---
 
