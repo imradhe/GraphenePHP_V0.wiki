@@ -11,7 +11,7 @@ git clone https://github.com/imradhe/GraphenePHP.git
 ```
 
 
-## 🎈 Copy config.php file
+## Copy config.php file
 ```bash
 cp config_example.php config.php
 ```
