@@ -31,6 +31,7 @@ APP_SLUG = [Directory name]
 ## Database Connection
 
 Now create a database in phpmyadmin and add your database details in config file
+
 ---
 
 If you want to know the status and get updates you can follow me on [Instagram @imraadhe](https://instagram.com/imraadhe)
