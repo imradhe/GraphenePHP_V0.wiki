@@ -29,6 +29,7 @@ APP_SLUG = [Directory name]
 > APP_SLUG = MyCoolApp
 
 ## Database Connection
+
 Now create a database in phpmyadmin and add your database details in config file
 ---
 
